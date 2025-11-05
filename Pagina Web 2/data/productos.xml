@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+    <producto>
+        <id>1</id>
+        <nombre>Tesla Model 0.2</nombre>
+        <precio>45999.99</precio>
+        <descripcion>El vehículo eléctrico más avanzado de la nueva generación</descripcion>
+        <categoria>vehiculos</categoria>
+        <imagen>../imagenes/sukunluche.jpg</imagen>
+    </producto>
+    <producto>
+        <id>2</id>
+        <nombre>Gato</nombre>
+        <precio>2</precio>
+        <descripcion>Gatito de compras</descripcion>
+        <categoria>energia</categoria>
+        <imagen>../imagenes/calajo.jpeg</imagen>
+    </producto>
+    <producto>
+        <id>3</id>
+        <nombre>Imagen 2</nombre>
+        <precio>1</precio>
+        <descripcion>Imagen de pruebita 2. No se</descripcion>
+        <categoria>Si</categoria>
+        <imagen>../imagenes/ACAUSAS.jpeg</imagen>
+    </producto>
+    <producto>
+        <id>4</id>
+        <nombre>Autopilot 0.2</nombre>
+        <precio>7999.99</precio>
+        <descripcion>Sistema de conducción autónoma mejorado</descripcion>
+        <categoria>tecnologia</categoria>
+        <imagen>../imagenes/gojoluche.jpg</imagen>
+    </producto>
+    <producto>
+        <id>5</id>
+        <nombre>Cybertruck 0.2</nombre>
+        <precio>69999.99</precio>
+        <descripcion>Pickup eléctrica con diseño futurista</descripcion>
+        <categoria>vehiculos</categoria>
+        <imagen>../imagenes/sukunluche.jpg</imagen>
+    </producto>
+    <producto>
+        <id>6</id>
+        <nombre>Tesla Bot 0.2</nombre>
+        <precio>29999.99</precio>
+        <descripcion>Robot humanoide para tareas automatizadas</descripcion>
+        <categoria>tecnologia</categoria>
+        <imagen>../imagenes/gojoluche.jpg</imagen>
+    </producto>
+</productos>
